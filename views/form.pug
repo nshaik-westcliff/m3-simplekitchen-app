@@ -26,6 +26,25 @@ form(action="/register" method="POST" class="form-registration")
         value=data.email
     )
 
+    //- new: username field
+    label(for="username") Username:
+    input(
+        type="text"
+        id="username"
+        name="username"
+        class="form-control"
+        value=data.username
+    )
+
+    //- new: password field (no value, so the password is never refilled)
+    label(for="password") Password:
+    input(
+        type="password"
+        id="password"
+        name="password"
+        class="form-control"
+    )
+
     input(
         type="submit"
         value="Register"
